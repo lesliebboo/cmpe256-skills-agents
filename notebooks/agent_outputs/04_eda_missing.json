@@ -1,0 +1,31 @@
+{
+  "step": "04_eda_missing",
+  "instructions": "Visualize missing data in the dataset using the visualize_missing tool.",
+  "data_shape": [
+    891,
+    12
+  ],
+  "data_columns": [
+    "PassengerId",
+    "Survived",
+    "Pclass",
+    "Name",
+    "Sex",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Ticket",
+    "Fare",
+    "Cabin",
+    "Embarked"
+  ],
+  "note": "Expect missing Age (177), Cabin (687), Embarked (2).",
+  "started_at": "2026-12-05 00:43:49",
+  "status": "ok",
+  "elapsed_sec": 24.7,
+  "tool_calls": [
+    "visualize_missing"
+  ],
+  "ai_message": "It seems that the `n_sample` parameter requires an integer value. Since we're visualizing missing data, we can use the entire dataset. Here's the corrected tool call:\n\n```\nvisualize_missing(data_raw=my_dataset)\n```\n\nThis will display a visualization of missing data in the dataset.",
+  "artifact_summary": {}
+}
